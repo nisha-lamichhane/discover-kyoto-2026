@@ -1,0 +1,361 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 140px;
+}
+
+body {
+    margin: 0;
+    background-color: whitesmoke;
+    color: #1f2a44;
+    font-family: "Roboto", Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+h1, h2 {
+    font-family: "Lora", Georgia, serif;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+h2 {
+    font-size: 1.75rem;
+    color: #c2410c;
+    padding: 10px;
+    border-bottom: 3px solid #e9c46a;
+}
+
+h3 {
+    color: teal;
+    font-size: 1.3rem;
+}
+
+p {
+    color: rgb(51, 51, 51);
+    text-align: justify;
+}
+
+.free {
+    color: green;
+}
+
+.price {
+    font-weight: bold;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    background-color: white;
+    padding: 0 40px;
+    width: 100%;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #d5d2ca;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: white;
+}
+
+.brand {
+    flex: 1;
+    min-width: 250px;
+}
+
+.brand p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+nav a {
+    color: #1f2a44;
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 3px solid transparent;
+    font-size: 1.1rem;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+nav a:hover,
+nav a:active {
+    color: #c2410c;
+    border-bottom-color: #c2410c;
+}
+
+.card {
+    padding: 20px;
+    background-color: #f3f1ec;
+    border: 1px solid #d5d2ca;
+    border-left: 6px solid #0f766e;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    border-left-color: #c2410c;
+}
+
+.note {
+    background-color: rgba(194, 65, 12, 0.2);
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.about-text,
+.about figure {
+    flex: 1;
+    min-width: 250px;
+}
+
+.about figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.about figure img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.about figcaption {
+    padding: 4px;
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.about-text h2 {
+    margin-top: 0;
+    padding-top: 0;
+    line-height: 1;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+footer {
+    padding: 30px 20px 40px 20px;
+    text-align: center;
+}
+
+.hero {
+    min-height: 60vh;
+    margin-top: 20px;
+    padding: 40px 20px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), url("images/kyoto.jpg");
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    color: white;
+    border-bottom: none;
+    animation: fadeUp 0.8s ease backwards;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    color: white;
+    animation: fadeUp 0.8s ease 0.3s backwards;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #c2410c;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.button:hover {
+    background-color: #9a3412;
+    box-shadow: 0 6px 14px rgba(194, 65, 12, 0.35);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.wide {
+    grid-column: span 2;
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.map {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: 8px;
+}
+
+.page-banner {
+    margin-top: 20px;
+    padding: 60px 20px;
+    border-radius: 8px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.5)
+    ), url("images/kyoto.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.page-banner h2 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: white;
+    border-bottom: none;
+}
+
+.page-banner p {
+    margin: 0;
+    color: white;
+}
+
+.contact-page {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.contact-info {
+    padding: 30px;
+    background-color: #1f2a44;
+    border-radius: 8px;
+    margin-top: 0;
+}
+
+.contact-info h3,
+.contact-info h4 {
+    color: #e9c46a;
+}
+
+.contact-info h3 {
+    margin-top: 0;
+}
+
+.contact-info p,
+.contact-info a {
+    color: white;
+}
+
+.info-item {
+    padding: 15px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.info-item h4 {
+    margin: 0 0 5px 0;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero .button {
+    animation: fadeUp 0.8s ease 0.3s backwards;
+}
+
+@media (max-width: 700px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .card-grid,
+    .contact,
+    .contact-page,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
